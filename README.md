@@ -4,13 +4,8 @@ This is a fork of [kirklin/skyward](https://github.com/kirklin/skyward) (v0.5.2)
 **The image here was built for HyperOS OS4.0.0.10.XOAEUXM (EEA, Android 17).**
 It is an unofficial build. All credit for Skyward goes to its author.
 
-> **Warning: not verified on hardware.** Touch, data decryption and Wi-Fi are
-> unconfirmed. Flash it at your own risk.
-
-## Download
-
-Get the image and `SHA256SUMS` from the
-[releases page](https://github.com/krmmyvz/skyward/releases).
+> **Do not flash: this build does not boot.** In the first hardware test on a
+> 15 Ultra, the recovery did not start. The download has been withdrawn.
 
 ## Requirements
 
